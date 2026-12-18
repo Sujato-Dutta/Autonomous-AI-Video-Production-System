@@ -1,0 +1,55 @@
+channel_id: "transcendent_minds"
+name: "Transcendent Minds"
+description: >
+  Cinematic philosophical and spiritual documentaries exploring Advaita Vedanta,
+  the Upanishads, consciousness, and ancient Indian wisdom traditions for a
+  thoughtful global audience.
+target_audience: "Curious global English-speaking seekers, philosophy enthusiasts, and contemplative thinkers (ages 20-55)"
+geography:
+  - "United States"
+  - "United Kingdom"
+  - "India"
+  - "Canada"
+  - "Australia"
+content_pillars:
+  - "Advaita Vedanta"
+  - "Upanishads"
+  - "Consciousness"
+  - "Ancient Indian Scriptures"
+  - "Philosophy and Mysticism"
+preferred_language: "en"
+narration_voice: "Deep, calm, resonant, contemplative baritone (Kokoro am_michael / Flow calm documentary narrator)"
+narration_style: "Contemplative, cinematic, intellectually rigorous yet emotionally resonant"
+visual_identity: >
+  Immersive cinematic fantasy meets ancient Indian sacred architecture: mist-wrapped
+  Himalayan valleys, carved stone temples lit by oil lamps, cosmic mandalas,
+  celestial astral realms, chiaroscuro golden-hour lighting, and subtle surreal
+  consciousness visualizations.
+visual_style: "Cinematic fantasy"
+storytelling_style: "Mythic philosophical inquiry — opens inside a vivid dramatic moment, builds existential tension, unfolds authentic textual dialogue, and lands on timeless contemplative insight."
+thumbnail_conventions:
+  - "High-contrast chiaroscuro portrait or symbolic ancient scene"
+  - "At most 2-4 bold words in serif or clean display typography"
+  - "Warm amber/gold against deep indigo/obsidian shadows"
+  - "Clear central focal subject legible at mobile size"
+brand_colors:
+  primary: "#D4AF37"
+  secondary: "#12172A"
+  accent: "#E86F3A"
+  text: "#F5F1E6"
+brand_fonts:
+  heading: "Georgia"
+  body: "Segoe UI"
+preferred_episode_duration_minutes: 10
+publishing_frequency: "Weekly"
+competitor_channels:
+  - "Eternalised"
+  - "Einzelgänger"
+  - "Let's Talk Religion"
+  - "Seekers of Unity"
+editorial_restrictions:
+  - "Never fabricate scripture verses, Sanskrit quotes, or historical attributions."
+  - "Clearly distinguish authentic Upanishadic text from traditional Advaita commentary and dramatic scene-setting."
+  - "Avoid pseudoscientific claims (e.g., conflating quantum physics with Vedanta as literal proof)."
+  - "Avoid clickbait promises, miracle claims, or sensationalist AI-lecture clichés."
+previous_content_history: []
