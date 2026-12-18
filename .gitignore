@@ -1,0 +1,57 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local caches, downloaded models, and portable binaries
+.cache/
+tools/
+*.onnx
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.zip
+
+# Generated productions, databases, and media outputs
+projects/
+*.db
+*.sqlite
+*.sqlite3
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.srt
+
+# Secrets, environment variables, browser session/cookies, and local overrides
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secret*
+cookies*.json
+storage_state*.json
+.streamlit/secrets.toml
+channels/*.local.yaml
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
