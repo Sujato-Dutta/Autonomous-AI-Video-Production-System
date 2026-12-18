@@ -1,0 +1,22 @@
+# Pronunciation overrides for Sanskrit, philosophical terms, and proper nouns.
+# Applied cleanly to local TTS synthesis and verified against subtitles.
+terms:
+  Nachiketa: "Naa-chee-kay-taa"
+  Katha Upanishad: "Ka-tha Oo-pa-nee-shad"
+  Upanishad: "Oo-pa-nee-shad"
+  Upanishads: "Oo-pa-nee-shads"
+  Advaita Vedanta: "Ud-vai-ta Vay-daan-ta"
+  Advaita: "Ud-vai-ta"
+  Vedanta: "Vay-daan-ta"
+  Yama: "Ya-ma"
+  Vajashravasa: "Vaa-ja-shra-va-sa"
+  Brahman: "Brah-man"
+  Atman: "Aat-man"
+  Om: "Aum"
+  Shreyas: "Shray-yas"
+  Preyas: "Pray-yas"
+  Moksha: "Mok-sha"
+  Samsara: "Sam-saa-ra"
+  Dharma: "Dhar-ma"
+  Prana: "Praa-na"
+  Rigveda: "Rig-vay-da"

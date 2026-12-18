@@ -1,0 +1,72 @@
+app:
+  name: "Content Production Studio"
+  version: "0.1.0"
+  currency: "INR"
+  max_additional_spend: 0
+
+paths:
+  workspace_root: "."
+  channels_dir: "channels"
+  projects_dir: "projects"
+  prompts_dir: "prompts"
+  db_path: "projects/cps_studio.db"
+  cache_dir: ".cache"
+  tools_dir: "tools"
+  ffmpeg_bin: "tools/ffmpeg/bin/ffmpeg.exe"
+  ffprobe_bin: "tools/ffmpeg/bin/ffprobe.exe"
+
+browser:
+  chrome_cdp_url: "http://127.0.0.1:9222"
+  gemini_url: "https://gemini.google.com/app"
+  google_flow_url: "https://labs.google/fx/tools/flow"
+  youtube_studio_url: "https://studio.youtube.com"
+  navigation_timeout_ms: 45000
+  generation_poll_interval_s: 5
+  generation_timeout_s: 300
+
+video:
+  default_resolution: "1920x1080"
+  default_fps: 30
+  default_aspect_ratio: "16:9"
+  shorts_resolution: "1080x1920"
+  shorts_aspect_ratio: "9:16"
+  video_codec: "libx264"
+  audio_codec: "aac"
+  crf: 20
+  preset: "medium"
+
+audio:
+  preferred_provider: "auto" # auto | google_flow | kokoro_onnx | windows_sapi
+  kokoro_model_dir: ".cache/kokoro"
+  kokoro_default_voice: "am_michael"
+  kokoro_speed: 0.96
+  target_lufs: -14.0
+  music_duck_db: -18.0
+  pronunciation_dict_path: "config/pronunciation_dict.yaml"
+
+subtitles:
+  engine: "faster_whisper" # faster_whisper | transcript_align
+  whisper_model: "base"
+  whisper_device: "cpu"
+  whisper_compute_type: "int8"
+
+budget:
+  default_max_credits: 200
+  correction_reserve_ratio: 0.20
+  # Note: Exact model credit costs must be verified against live Google Flow UI;
+  # these defaults are initial conservative estimates labeled as estimates until observed.
+  estimated_unit_costs:
+    video_clip_veo_fast: 20
+    video_clip_veo_quality: 100
+    image_nano_banana: 2
+    image_imagen: 4
+    native_audio_clip: 5
+    gemini_chat_prompt: 0
+    local_kokoro_tts: 0
+    local_ffmpeg_ken_burns: 0
+
+quality_control:
+  max_scene_retries: 2
+  min_audio_rms_db: -45.0
+  max_silence_ratio: 0.35
+  black_frame_threshold: 0.98

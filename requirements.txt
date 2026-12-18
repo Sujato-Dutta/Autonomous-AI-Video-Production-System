@@ -1,0 +1,10 @@
+streamlit>=1.38.0
+pydantic>=2.7.0
+pyyaml>=6.0.1
+pillow>=10.0.0
+faster-whisper>=1.0.0
+kokoro-onnx>=0.4.0
+soundfile>=0.12.1
+numpy>=1.26.0
+playwright>=1.45.0
+pytest>=8.0.0
